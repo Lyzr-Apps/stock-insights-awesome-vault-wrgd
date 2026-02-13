@@ -1,0 +1,58 @@
+{
+  "agent_name": "Investment Advisor Agent",
+  "agent_id": "698f361c78357a0e3473e984",
+  "description": "Researches market opportunities, analyzes potential investments, provides buy/sell/hold recommendations with detailed fundamental and technical analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "market_overview": "string",
+      "recommendations": [
+        {
+          "symbol": "string",
+          "company_name": "string",
+          "recommendation": "string",
+          "confidence": "string",
+          "current_price": "string",
+          "price_target_bull": "string",
+          "price_target_base": "string",
+          "price_target_bear": "string",
+          "fundamental_analysis": "string",
+          "technical_analysis": "string",
+          "news_sentiment": "string",
+          "risk_factors": "string",
+          "summary": "string"
+        }
+      ],
+      "general_outlook": "string",
+      "analysis_timestamp": "string",
+      "analysis_depth": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "market_overview": "Current market conditions summary",
+      "recommendations": [
+        {
+          "symbol": "Stock ticker symbol",
+          "company_name": "Full company name",
+          "recommendation": "BUY, SELL, or HOLD recommendation",
+          "confidence": "Confidence level of the recommendation",
+          "current_price": "Current stock price",
+          "price_target_bull": "Bullish price target",
+          "price_target_base": "Base case price target",
+          "price_target_bear": "Bearish price target",
+          "fundamental_analysis": "Fundamental analysis summary",
+          "technical_analysis": "Technical analysis summary",
+          "news_sentiment": "Recent news and sentiment analysis",
+          "risk_factors": "Key risk factors",
+          "summary": "Overall assessment summary"
+        }
+      ],
+      "general_outlook": "Overall market outlook and strategy advice",
+      "analysis_timestamp": "When the analysis was performed",
+      "analysis_depth": "Whether quick or deep analysis was performed"
+    }
+  }
+}

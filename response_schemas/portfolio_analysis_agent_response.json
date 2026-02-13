@@ -1,0 +1,62 @@
+{
+  "agent_name": "Portfolio Analysis Agent",
+  "agent_id": "698f360278357a0e3473e982",
+  "description": "Analyzes user's stock portfolio every morning, evaluates performance, identifies trends, assesses risks, and compiles comprehensive insights report sent via email",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "portfolio_summary": "string",
+      "total_change_percent": "string",
+      "top_performers": [
+        {
+          "symbol": "string",
+          "change": "string",
+          "analysis": "string"
+        }
+      ],
+      "underperformers": [
+        {
+          "symbol": "string",
+          "change": "string",
+          "analysis": "string"
+        }
+      ],
+      "market_trends": [
+        "string"
+      ],
+      "risk_assessment": "string",
+      "outlook": "string",
+      "email_status": "string",
+      "analysis_date": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "portfolio_summary": "Overall portfolio performance summary",
+      "total_change_percent": "Total portfolio change percentage",
+      "top_performers": [
+        {
+          "symbol": "Stock ticker symbol",
+          "change": "Price change percentage",
+          "analysis": "Performance analysis for this stock"
+        }
+      ],
+      "underperformers": [
+        {
+          "symbol": "Stock ticker symbol",
+          "change": "Price change percentage",
+          "analysis": "Performance analysis for this stock"
+        }
+      ],
+      "market_trends": [
+        "sample string"
+      ],
+      "risk_assessment": "Overall risk evaluation",
+      "outlook": "Forward-looking market outlook",
+      "email_status": "Status of email delivery",
+      "analysis_date": "Date of analysis"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "agent_id": "698f361c78357a0e3473e984",
+  "agent_name": "Investment Advisor Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "result": {
+            "type": "object",
+            "properties": {
+              "market_overview": {
+                "type": "string",
+                "description": "Current market conditions summary"
+              },
+              "recommendations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "symbol": { "type": "string", "description": "Stock ticker symbol" },
+                    "company_name": { "type": "string", "description": "Full company name" },
+                    "recommendation": { "type": "string", "description": "BUY, SELL, or HOLD recommendation" },
+                    "confidence": { "type": "string", "description": "Confidence level of the recommendation" },
+                    "current_price": { "type": "string", "description": "Current stock price" },
+                    "price_target_bull": { "type": "string", "description": "Bullish price target" },
+                    "price_target_base": { "type": "string", "description": "Base case price target" },
+                    "price_target_bear": { "type": "string", "description": "Bearish price target" },
+                    "fundamental_analysis": { "type": "string", "description": "Fundamental analysis summary" },
+                    "technical_analysis": { "type": "string", "description": "Technical analysis summary" },
+                    "news_sentiment": { "type": "string", "description": "Recent news and sentiment analysis" },
+                    "risk_factors": { "type": "string", "description": "Key risk factors" },
+                    "summary": { "type": "string", "description": "Overall assessment summary" }
+                  },
+                  "required": ["symbol", "company_name", "recommendation", "confidence", "current_price", "price_target_bull", "price_target_base", "price_target_bear", "fundamental_analysis", "technical_analysis", "news_sentiment", "risk_factors", "summary"],
+                  "additionalProperties": false
+                },
+                "description": "Stock recommendations with detailed analysis"
+              },
+              "general_outlook": {
+                "type": "string",
+                "description": "Overall market outlook and strategy advice"
+              },
+              "analysis_timestamp": {
+                "type": "string",
+                "description": "When the analysis was performed"
+              },
+              "analysis_depth": {
+                "type": "string",
+                "description": "Whether quick or deep analysis was performed"
+              }
+            },
+            "required": ["market_overview", "recommendations", "general_outlook", "analysis_timestamp", "analysis_depth"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["result"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

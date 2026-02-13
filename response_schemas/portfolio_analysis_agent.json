@@ -1,0 +1,85 @@
+{
+  "agent_id": "698f360278357a0e3473e982",
+  "agent_name": "Portfolio Analysis Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "result": {
+            "type": "object",
+            "properties": {
+              "portfolio_summary": {
+                "type": "string",
+                "description": "Overall portfolio performance summary"
+              },
+              "total_change_percent": {
+                "type": "string",
+                "description": "Total portfolio change percentage"
+              },
+              "top_performers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "symbol": { "type": "string", "description": "Stock ticker symbol" },
+                    "change": { "type": "string", "description": "Price change percentage" },
+                    "analysis": { "type": "string", "description": "Performance analysis for this stock" }
+                  },
+                  "required": ["symbol", "change", "analysis"],
+                  "additionalProperties": false
+                },
+                "description": "Top performing stocks in the portfolio"
+              },
+              "underperformers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "symbol": { "type": "string", "description": "Stock ticker symbol" },
+                    "change": { "type": "string", "description": "Price change percentage" },
+                    "analysis": { "type": "string", "description": "Performance analysis for this stock" }
+                  },
+                  "required": ["symbol", "change", "analysis"],
+                  "additionalProperties": false
+                },
+                "description": "Underperforming stocks in the portfolio"
+              },
+              "market_trends": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "Key market trends affecting the portfolio"
+              },
+              "risk_assessment": {
+                "type": "string",
+                "description": "Overall risk evaluation"
+              },
+              "outlook": {
+                "type": "string",
+                "description": "Forward-looking market outlook"
+              },
+              "email_status": {
+                "type": "string",
+                "description": "Status of email delivery"
+              },
+              "analysis_date": {
+                "type": "string",
+                "description": "Date of analysis"
+              }
+            },
+            "required": ["portfolio_summary", "total_change_percent", "top_performers", "underperformers", "market_trends", "risk_assessment", "outlook", "email_status", "analysis_date"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["result"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
